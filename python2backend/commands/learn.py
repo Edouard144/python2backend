@@ -4,6 +4,7 @@ from rich.markdown import Markdown
 from rich.table import Table
 
 from python2backend.core.topics import get_topic, load_topics, read_lesson
+from python2backend.storage.progress import get_status, set_status
 
 console = Console()
 
@@ -31,3 +32,5 @@ def learn(topic_id: str = typer.Argument(..., help="Topic ID, see `topics`.")) -
         console.print(f"[yellow]{topic.title}[/yellow] is not written yet. Coming soon.")
         return
     console.print(Markdown(lesson))
+    if get_status(topic_id) == "not_started":
+        set_status(topic_id, "learning")
