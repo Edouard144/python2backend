@@ -15,3 +15,19 @@ projects:
     title: Basic expense calculator
     description: Record expenses in a list and report the total and the largest one.
     requires: [lists, loops, operators]
+  - id: student-management
+    title: Student management application
+    description: Add, list and save students using classes and JSON.
+    requires: [classes-objects, file-handling, working-with-json]
+  - id: contact-manager
+    title: Contact management system
+    description: Store contacts, search them and handle bad input safely.
+    requires: [working-with-json, exception-handling, dictionaries]
+  - id: file-organizer
+    title: File organizer
+    description: Sort files in a folder into subfolders by type.
+    requires: [file-handling, modules-packages]
+  - id: library-system
+    title: Library management system
+    description: Model books and members with inheritance and save the data.
+    requires: [classes-objects, inheritance, working-with-json]
