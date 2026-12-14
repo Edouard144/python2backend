@@ -1,4 +1,4 @@
-cat > pyproject.toml << 'EOF'
+
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
@@ -32,4 +32,6 @@ Repository = "https://github.com/Edouard144/python2backend"
 
 [tool.hatch.build.targets.wheel]
 packages = ["python2backend"]
-EOF
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
