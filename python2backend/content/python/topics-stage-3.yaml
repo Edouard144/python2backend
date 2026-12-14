@@ -1,0 +1,54 @@
+stage: 3
+topics:
+  - id: async-programming
+    title: Async programming
+    summary: Write concurrent code with async and await.
+    prerequisites: [comprehensions, decorators]
+  - id: async-advanced
+    title: Advanced async patterns
+    summary: Tasks, timeouts, and cancellation.
+    prerequisites: [async-programming]
+  - id: websockets
+    title: WebSockets
+    summary: Full-duplex communication over a single TCP connection.
+    prerequisites: [async-programming]
+  - id: databases-sql
+    title: SQL databases
+    summary: Store and query relational data.
+    prerequisites: [file-handling, modules-packages]
+  - id: orm
+    title: Object-relational mapping
+    summary: Map Python classes to database tables.
+    prerequisites: [databases-sql, classes-objects]
+  - id: migrations
+    title: Database migrations
+    summary: Evolve your schema safely over time.
+    prerequisites: [orm]
+  - id: api-design
+    title: REST API design
+    summary: Build clean, predictable HTTP APIs.
+    prerequisites: [databases-sql, exception-handling]
+  - id: authentication
+    title: Authentication and authorization
+    summary: Secure your APIs with tokens and roles.
+    prerequisites: [api-design]
+  - id: testing
+    title: Testing
+    summary: Write unit and integration tests.
+    prerequisites: [exception-handling, modules-packages]
+  - id: ci-cd
+    title: CI/CD pipelines
+    summary: Automate testing and deployment.
+    prerequisites: [testing]
+  - id: docker
+    title: Docker containers
+    summary: Package apps for consistent deployment.
+    prerequisites: [ci-cd]
+  - id: deployment
+    title: Production deployment
+    summary: Run your backend reliably in the cloud.
+    prerequisites: [docker, authentication]
+  - id: monitoring
+    title: Observability
+    summary: Logs, metrics, and traces for production.
+    prerequisites: [deployment]

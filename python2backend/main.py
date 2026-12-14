@@ -10,6 +10,7 @@ from python2backend.commands.reset import reset
 from python2backend.commands.roadmap import roadmap
 from python2backend.commands.search import search
 from python2backend.commands.start import start
+from python2backend.commands.stats import stats
 
 app = typer.Typer(
     help="From Python beginner to backend developer.",
@@ -27,6 +28,7 @@ app.command("search")(search)
 app.command("projects")(projects)
 app.command("next")(next_topic)
 app.command("reset")(reset)
+app.command("stats")(stats)
 
 
 def version_callback(value: bool) -> None:
