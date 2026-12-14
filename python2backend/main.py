@@ -2,6 +2,7 @@ import typer
 
 from python2backend import __version__
 from python2backend.commands.learn import learn, topics
+from python2backend.commands.progress import mark, progress
 from python2backend.commands.roadmap import roadmap
 from python2backend.commands.start import start
 
@@ -14,6 +15,8 @@ app.command("start")(start)
 app.command("roadmap")(roadmap)
 app.command("learn")(learn)
 app.command("topics")(topics)
+app.command("progress")(progress)
+app.command("mark")(mark)
 
 
 def version_callback(value: bool) -> None:
