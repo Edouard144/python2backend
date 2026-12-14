@@ -21,5 +21,7 @@ def test_next_topics_starts_with_root():
 
 
 def test_search():
-    assert [t.id for t in search_topics("variable")] == ["variables"]
+    ids = [t.id for t in search_topics("variable")]
+    assert "variables" in ids
+    assert "variable-scope" in ids
     assert search_topics("zzz") == []
