@@ -1,0 +1,35 @@
+cat > pyproject.toml << 'EOF'
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "python2backend"
+version = "0.1.0"
+description = "From Python beginner to backend developer. A free, open-source CLI learning path."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Edouard TUYUBAHE", email = "edouardtuyubahe@gmail.com" }]
+keywords = ["python", "backend", "django", "learning", "cli", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Intended Audience :: Education",
+]
+dependencies = [
+    "typer>=0.12",
+    "rich>=13.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+python2backend = "python2backend.main:app"
+
+[project.urls]
+Homepage = "https://github.com/Edouard144/python2backend"
+Repository = "https://github.com/Edouard144/python2backend"
+
+[tool.hatch.build.targets.wheel]
+packages = ["python2backend"]
+EOF
