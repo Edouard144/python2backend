@@ -1,0 +1,62 @@
+stage: 4
+topics:
+  - id: what-are-databases
+    title: What databases are
+    summary: Why applications need organised, permanent storage.
+    prerequisites: [file-handling, working-with-json]
+  - id: relational-databases
+    title: Relational databases
+    summary: Store data in tables that connect to each other.
+    prerequisites: [what-are-databases]
+  - id: dbms
+    title: Database management systems
+    summary: The software that stores and serves your data.
+    prerequisites: [relational-databases]
+  - id: tables-rows-columns
+    title: Tables, rows and columns
+    summary: The basic building blocks of a relational database.
+    prerequisites: [relational-databases]
+  - id: keys
+    title: Primary and foreign keys
+    summary: Identify rows and link tables together.
+    prerequisites: [tables-rows-columns]
+  - id: sql-fundamentals
+    title: SQL fundamentals
+    summary: The language used to talk to databases.
+    prerequisites: [tables-rows-columns, dbms]
+  - id: crud
+    title: CRUD operations
+    summary: Create, read, update and delete data.
+    prerequisites: [sql-fundamentals]
+  - id: filtering-sorting
+    title: Filtering and sorting
+    summary: Find exactly the rows you need, in the right order.
+    prerequisites: [crud]
+  - id: joins
+    title: Joins
+    summary: Combine data from several tables.
+    prerequisites: [filtering-sorting, keys]
+  - id: relationships
+    title: Relationships
+    summary: One-to-one, one-to-many and many-to-many.
+    prerequisites: [keys]
+  - id: constraints
+    title: Constraints
+    summary: Rules that keep your data valid.
+    prerequisites: [crud, keys]
+  - id: indexes
+    title: Indexes
+    summary: Make searches fast.
+    prerequisites: [filtering-sorting]
+  - id: normalization
+    title: Database normalization
+    summary: Remove duplication by organising tables well.
+    prerequisites: [relationships, joins]
+  - id: postgresql
+    title: PostgreSQL
+    summary: A powerful production database.
+    prerequisites: [constraints, indexes]
+  - id: database-design
+    title: Database design
+    summary: Turn a real problem into a good schema.
+    prerequisites: [normalization, postgresql]
