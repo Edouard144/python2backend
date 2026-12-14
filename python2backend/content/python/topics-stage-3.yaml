@@ -1,54 +1,54 @@
 stage: 3
 topics:
-  - id: async-programming
-    title: Async programming
-    summary: Write concurrent code with async and await.
-    prerequisites: [comprehensions, decorators]
-  - id: async-advanced
-    title: Advanced async patterns
-    summary: Tasks, timeouts, and cancellation.
-    prerequisites: [async-programming]
-  - id: websockets
-    title: WebSockets
-    summary: Full-duplex communication over a single TCP connection.
-    prerequisites: [async-programming]
-  - id: databases-sql
-    title: SQL databases
-    summary: Store and query relational data.
-    prerequisites: [file-handling, modules-packages]
-  - id: orm
-    title: Object-relational mapping
-    summary: Map Python classes to database tables.
-    prerequisites: [databases-sql, classes-objects]
-  - id: migrations
-    title: Database migrations
-    summary: Evolve your schema safely over time.
-    prerequisites: [orm]
-  - id: api-design
-    title: REST API design
-    summary: Build clean, predictable HTTP APIs.
-    prerequisites: [databases-sql, exception-handling]
-  - id: authentication
-    title: Authentication and authorization
-    summary: Secure your APIs with tokens and roles.
-    prerequisites: [api-design]
-  - id: testing
-    title: Testing
-    summary: Write unit and integration tests.
+  - id: git
+    title: Git fundamentals
+    summary: Track changes and collaborate with version control.
+    prerequisites: [file-handling]
+  - id: linux-fundamentals
+    title: Linux fundamentals
+    summary: Essential commands for working on servers.
+    prerequisites: [git]
+  - id: branches-merging
+    title: Branches and merging
+    summary: Work on features in isolation and merge them back.
+    prerequisites: [git]
+  - id: pull-requests
+    title: Pull requests
+    summary: Propose and review changes before merging.
+    prerequisites: [branches-merging]
+  - id: pip-packages
+    title: pip and package management
+    summary: Install and manage third-party Python packages.
+    prerequisites: [modules-packages]
+  - id: project-structure
+    title: Python project structures
+    summary: Organise code, tests and config in a standard layout.
+    prerequisites: [modules-packages, file-handling]
+  - id: debugging
+    title: Debugging
+    summary: Find and fix bugs systematically.
+    prerequisites: [exception-handling]
+  - id: pep8
+    title: Code readability and PEP 8
+    summary: Write clean, consistent Python code.
+    prerequisites: [functions]
+  - id: documentation
+    title: Documentation
+    summary: Document your code so others can use it.
+    prerequisites: [functions]
+  - id: unit-testing
+    title: Unit testing
+    summary: Write automated tests for your code.
     prerequisites: [exception-handling, modules-packages]
+  - id: github
+    title: GitHub collaboration
+    summary: Host repositories and collaborate on GitHub.
+    prerequisites: [git, pull-requests]
   - id: ci-cd
     title: CI/CD pipelines
     summary: Automate testing and deployment.
-    prerequisites: [testing]
-  - id: docker
-    title: Docker containers
-    summary: Package apps for consistent deployment.
-    prerequisites: [ci-cd]
+    prerequisites: [unit-testing, github]
   - id: deployment
     title: Production deployment
-    summary: Run your backend reliably in the cloud.
-    prerequisites: [docker, authentication]
-  - id: monitoring
-    title: Observability
-    summary: Logs, metrics, and traces for production.
-    prerequisites: [deployment]
+    summary: Deploy your backend to the cloud.
+    prerequisites: [ci-cd, project-structure]

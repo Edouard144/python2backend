@@ -31,3 +31,15 @@ projects:
     title: Library management system
     description: Model books and members with inheritance and save the data.
     requires: [classes-objects, inheritance, working-with-json]
+  - id: publish-package
+    title: Create and publish a Python package
+    description: Structure a small library, add tests and build it for publishing.
+    requires: [project-structure, unit-testing, pip-packages]
+  - id: github-collaboration
+    title: Collaborate on a GitHub repository
+    description: Fork a repository, create a branch and open a pull request.
+    requires: [github, branches-merging, pull-requests]
+  - id: organize-application
+    title: Organize an existing application
+    description: Restructure an old project with tests, docs and PEP 8 style.
+    requires: [project-structure, pep8, documentation]
