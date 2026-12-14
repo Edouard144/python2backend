@@ -1,0 +1,17 @@
+projects:
+  - id: calculator
+    title: Simple calculator
+    description: Ask for two numbers and an operator, then print the result.
+    requires: [input-output, operators, conditionals]
+  - id: guessing-game
+    title: Number guessing game
+    description: The computer picks a number and the player guesses until correct.
+    requires: [loops, conditionals, input-output]
+  - id: student-info
+    title: Student information program
+    description: Store and display student details using dictionaries.
+    requires: [dictionaries, strings, input-output]
+  - id: expense-calculator
+    title: Basic expense calculator
+    description: Record expenses in a list and report the total and the largest one.
+    requires: [lists, loops, operators]
