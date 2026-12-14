@@ -1,0 +1,25 @@
+stages:
+  - id: 1
+    title: Programming and Python Foundations
+    objective: Understand programming and write basic Python programs.
+  - id: 2
+    title: Intermediate Python
+    objective: Organize code into reusable, structured applications.
+  - id: 3
+    title: Developer Tools and Professional Workflow
+    objective: Work with Git, GitHub, virtual environments and testing.
+  - id: 4
+    title: Databases and SQL
+    objective: Understand how applications store and manage data.
+  - id: 5
+    title: Web Development Fundamentals
+    objective: Understand how clients and servers communicate.
+  - id: 6
+    title: Django Web Framework
+    objective: Build complete web applications with Django.
+  - id: 7
+    title: Django REST Framework
+    objective: Design and build professional REST APIs.
+  - id: 8
+    title: Advanced Backend Engineering
+    objective: Build, deploy and maintain production-oriented systems.
