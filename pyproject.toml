@@ -8,7 +8,7 @@ name = "python2backend"
 version = "0.1.0"
 description = "From Python beginner to backend developer. A free, open-source CLI learning path."
 readme = "README.md"
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "Edouard TUYUBAHE", email = "edouardtuyubahe@gmail.com" }]
 keywords = ["python", "backend", "django", "learning", "cli", "education"]
