@@ -1,0 +1,18 @@
+stage: 1
+topics:
+  - id: what-is-programming
+    title: What programming is
+    summary: How computers follow instructions and why we write code.
+    prerequisites: []
+  - id: what-is-python
+    title: What Python is and how it works
+    summary: Meet Python and learn how it runs your code.
+    prerequisites: [what-is-programming]
+  - id: variables
+    title: Variables and constants
+    summary: Store and name values in your programs.
+    prerequisites: [what-is-python]
+  - id: data-types
+    title: Data types
+    summary: Numbers, text and booleans.
+    prerequisites: [variables]
