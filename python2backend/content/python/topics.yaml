@@ -16,3 +16,47 @@ topics:
     title: Data types
     summary: Numbers, text and booleans.
     prerequisites: [variables]
+  - id: type-conversion
+    title: Type conversion
+    summary: Turn one type of value into another.
+    prerequisites: [data-types]
+  - id: input-output
+    title: Input and output
+    summary: Read from the user and show results.
+    prerequisites: [type-conversion]
+  - id: operators
+    title: Operators
+    summary: Calculate and compare values.
+    prerequisites: [data-types]
+  - id: conditionals
+    title: Conditional statements
+    summary: Make your program take decisions.
+    prerequisites: [operators]
+  - id: loops
+    title: Loops
+    summary: Repeat actions without repeating code.
+    prerequisites: [conditionals]
+  - id: strings
+    title: Strings and string operations
+    summary: Work with text.
+    prerequisites: [loops]
+  - id: lists
+    title: Lists
+    summary: Store many values in order.
+    prerequisites: [loops]
+  - id: tuples
+    title: Tuples
+    summary: Fixed collections of values.
+    prerequisites: [lists]
+  - id: sets
+    title: Sets
+    summary: Collections of unique values.
+    prerequisites: [lists]
+  - id: dictionaries
+    title: Dictionaries
+    summary: Store data as key and value pairs.
+    prerequisites: [lists]
+  - id: problem-solving
+    title: Basic problem-solving
+    summary: Break a problem into small steps.
+    prerequisites: [strings, tuples, sets, dictionaries]
