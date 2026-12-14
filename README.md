@@ -6,9 +6,30 @@ A free, open-source learning path for Python and Django backend development, del
 
 ## Status
 
-🚧 Under development.
+🚧 Early development. Stage 1 (Python Foundations) lessons are being written.
 
-## Planned usage
+## Install (from source for now)
+
+```
+git clone https://github.com/Edouard144/python2backend.git
+cd python2backend
+pip install -e .
+```
+
+## Commands
+
+| Command | What it does |
+| --- | --- |
+| `python2backend start` | Introduce the learning journey |
+| `python2backend roadmap` | Show all learning stages |
+| `python2backend topics` | List topics |
+| `python2backend learn <topic>` | Read a lesson |
+| `python2backend mark <topic> <status>` | Update your progress |
+| `python2backend progress` | See your progress |
+| `python2backend check [topic]` | Check prerequisites or what is next |
+| `python2backend search <word>` | Search topics |
+| `python2backend projects` | See practical projects |
+| `python2backend reset` | Delete your progress |
 
 ## Roadmap
 
