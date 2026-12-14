@@ -4,6 +4,7 @@ from python2backend import __version__
 from python2backend.commands.check import check
 from python2backend.commands.learn import learn, topics
 from python2backend.commands.progress import mark, progress
+from python2backend.commands.projects import projects
 from python2backend.commands.reset import reset
 from python2backend.commands.roadmap import roadmap
 from python2backend.commands.search import search
@@ -22,6 +23,7 @@ app.command("progress")(progress)
 app.command("mark")(mark)
 app.command("check")(check)
 app.command("search")(search)
+app.command("projects")(projects)
 app.command("reset")(reset)
 
 
