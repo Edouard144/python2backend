@@ -43,3 +43,15 @@ projects:
     title: Organize an existing application
     description: Restructure an old project with tests, docs and PEP 8 style.
     requires: [project-structure, pep8, documentation]
+  - id: school-database
+    title: School database
+    description: Design tables for students, classes and enrollments, then query them.
+    requires: [keys, crud, joins]
+  - id: inventory-database
+    title: Inventory database
+    description: Track products and stock levels with constraints and filtered reports.
+    requires: [crud, filtering-sorting, constraints]
+  - id: library-database
+    title: Library database
+    description: Model books, members and loans using relationships and joins.
+    requires: [relationships, joins, normalization]
