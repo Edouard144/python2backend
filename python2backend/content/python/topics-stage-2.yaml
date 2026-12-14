@@ -1,0 +1,78 @@
+stage: 2
+topics:
+  - id: functions
+    title: Functions
+    summary: Group code into reusable named blocks.
+    prerequisites: [problem-solving]
+  - id: parameters-arguments
+    title: Parameters and arguments
+    summary: Pass data into functions.
+    prerequisites: [functions]
+  - id: return-values
+    title: Return values
+    summary: Get results back from functions.
+    prerequisites: [functions]
+  - id: variable-scope
+    title: Variable scope
+    summary: Where a variable can be used.
+    prerequisites: [functions]
+  - id: recursion
+    title: Recursion
+    summary: Functions that call themselves.
+    prerequisites: [return-values]
+  - id: lambda-functions
+    title: Lambda functions
+    summary: Small anonymous functions.
+    prerequisites: [parameters-arguments, return-values]
+  - id: comprehensions
+    title: Comprehensions
+    summary: Build lists, dictionaries and sets in one line.
+    prerequisites: [lists, dictionaries, sets]
+  - id: modules-packages
+    title: Modules and packages
+    summary: Split code across files and import it.
+    prerequisites: [functions]
+  - id: exception-handling
+    title: Exception handling
+    summary: Handle errors without crashing.
+    prerequisites: [functions]
+  - id: file-handling
+    title: File handling
+    summary: Read and write files.
+    prerequisites: [exception-handling]
+  - id: working-with-json
+    title: Working with JSON
+    summary: Store and exchange structured data.
+    prerequisites: [file-handling, dictionaries]
+  - id: classes-objects
+    title: Classes, objects and constructors
+    summary: Model real things in code.
+    prerequisites: [functions]
+  - id: encapsulation
+    title: Encapsulation
+    summary: Protect and hide internal data.
+    prerequisites: [classes-objects]
+  - id: inheritance
+    title: Inheritance
+    summary: Reuse behaviour from another class.
+    prerequisites: [classes-objects]
+  - id: polymorphism
+    title: Polymorphism
+    summary: Different objects, same interface.
+    prerequisites: [inheritance]
+  - id: abstraction
+    title: Abstraction
+    summary: Expose what matters, hide the rest.
+    prerequisites: [polymorphism]
+  - id: iterators-generators
+    title: Iterators and generators
+    summary: Produce values one at a time.
+    prerequisites: [comprehensions]
+  - id: decorators
+    title: Decorators
+    summary: Add behaviour to functions.
+    prerequisites: [lambda-functions, variable-scope]
+  - id: context-managers
+    title: Context managers
+    summary: Safely set up and clean up resources.
+    prerequisites: [file-handling, classes-objects]
