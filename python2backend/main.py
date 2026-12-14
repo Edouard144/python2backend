@@ -1,9 +1,11 @@
 import typer
 
 from python2backend import __version__
+from python2backend.commands.check import check
 from python2backend.commands.learn import learn, topics
 from python2backend.commands.progress import mark, progress
 from python2backend.commands.roadmap import roadmap
+from python2backend.commands.search import search
 from python2backend.commands.start import start
 
 app = typer.Typer(
@@ -17,6 +19,8 @@ app.command("learn")(learn)
 app.command("topics")(topics)
 app.command("progress")(progress)
 app.command("mark")(mark)
+app.command("check")(check)
+app.command("search")(search)
 
 
 def version_callback(value: bool) -> None:

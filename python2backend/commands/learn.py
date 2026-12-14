@@ -3,6 +3,7 @@ from rich.console import Console
 from rich.markdown import Markdown
 from rich.table import Table
 
+from python2backend.core.dependencies import missing_prerequisites
 from python2backend.core.topics import get_topic, load_topics, read_lesson
 from python2backend.storage.progress import get_status, set_status
 
@@ -26,6 +27,11 @@ def learn(topic_id: str = typer.Argument(..., help="Topic ID, see `topics`.")) -
     if topic is None:
         console.print(f"[red]Unknown topic:[/red] {topic_id}. Run `python2backend topics`.")
         raise typer.Exit(code=1)
+
+    missing = missing_prerequisites(topic_id)
+    if missing:
+        names = ", ".join(t.title for t in missing)
+        console.print(f"[yellow]Tip: finish first → {names}[/yellow]\n")
 
     lesson = read_lesson(topic_id)
     if lesson is None:
