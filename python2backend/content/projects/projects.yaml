@@ -67,3 +67,19 @@ projects:
     title: Design an API specification
     description: Plan the endpoints, methods and responses of a small API on paper.
     requires: [rest, apis, status-codes]
+  - id: blog-application
+    title: Blog application
+    description: Build a blog with posts, comments, forms and the admin.
+    requires: [models, views, templates, forms, django-admin]
+  - id: school-management-system
+    title: School management system
+    description: Manage students, teachers and classes with Django models and permissions.
+    requires: [django-orm, migrations, permissions]
+  - id: authentication-system
+    title: Authentication system
+    description: Add registration, login, logout and protected pages.
+    requires: [django-authentication, forms, templates]
+  - id: event-management
+    title: Event management application
+    description: Let users create and join events with relationships and permissions.
+    requires: [models, django-orm, django-authentication, url-routing]
