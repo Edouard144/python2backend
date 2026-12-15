@@ -55,3 +55,15 @@ projects:
     title: Library database
     description: Model books, members and loans using relationships and joins.
     requires: [relationships, joins, normalization]
+  - id: consume-public-api
+    title: Consume a public API
+    description: Fetch data from a public API with Python and display it neatly.
+    requires: [apis, working-with-json, pip-packages]
+  - id: http-client
+    title: Build a small HTTP client
+    description: Write a tool that sends requests and prints status, headers and body.
+    requires: [http-methods, status-codes, headers-bodies]
+  - id: api-specification
+    title: Design an API specification
+    description: Plan the endpoints, methods and responses of a small API on paper.
+    requires: [rest, apis, status-codes]
