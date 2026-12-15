@@ -1,0 +1,82 @@
+stage: 7
+topics:
+  - id: intro-drf
+    title: Introduction to Django REST Framework
+    summary: Turn Django into a powerful API backend.
+    prerequisites: [rest, django-orm, views]
+  - id: serializers
+    title: Serializers
+    summary: Convert models to JSON and validate incoming data.
+    prerequisites: [intro-drf, models]
+  - id: api-views
+    title: API views
+    summary: Handle requests with function and class based API views.
+    prerequisites: [serializers]
+  - id: generic-views
+    title: Generic views
+    summary: Build common endpoints with very little code.
+    prerequisites: [api-views]
+  - id: viewsets
+    title: Viewsets
+    summary: Group related actions into one class.
+    prerequisites: [generic-views]
+  - id: routers
+    title: Routers
+    summary: Generate URLs for viewsets automatically.
+    prerequisites: [viewsets, url-routing]
+  - id: crud-apis
+    title: CRUD APIs
+    summary: Build complete create, read, update and delete endpoints.
+    prerequisites: [routers, crud]
+  - id: drf-authentication
+    title: API authentication
+    summary: Identify who is calling your API.
+    prerequisites: [crud-apis, django-authentication]
+  - id: jwt-authentication
+    title: JWT authentication
+    summary: Stateless token-based login for APIs.
+    prerequisites: [drf-authentication]
+  - id: drf-permissions
+    title: API permissions
+    summary: Control who can do what on each endpoint.
+    prerequisites: [drf-authentication, permissions]
+  - id: custom-permissions
+    title: Custom permissions
+    summary: Write your own access rules.
+    prerequisites: [drf-permissions]
+  - id: filtering
+    title: Filtering
+    summary: Let clients narrow results with query parameters.
+    prerequisites: [crud-apis, filtering-sorting]
+  - id: searching-ordering
+    title: Searching and ordering
+    summary: Add search and sorting to endpoints.
+    prerequisites: [filtering]
+  - id: pagination
+    title: Pagination
+    summary: Return large lists in small pages.
+    prerequisites: [crud-apis]
+  - id: validation
+    title: Validation
+    summary: Reject bad data with clear error messages.
+    prerequisites: [serializers]
+  - id: nested-serializers
+    title: Nested serializers
+    summary: Represent related objects inside a response.
+    prerequisites: [serializers, relationships]
+  - id: api-documentation
+    title: API documentation
+    summary: Generate interactive documentation automatically.
+    prerequisites: [crud-apis]
+  - id: api-testing
+    title: API testing
+    summary: Automated tests for your endpoints.
+    prerequisites: [crud-apis, django-testing]
+  - id: file-uploads
+    title: File uploads
+    summary: Accept images and documents through your API.
+    prerequisites: [crud-apis, static-media-files]
+  - id: api-versioning
+    title: API versioning
+    summary: Change your API without breaking existing clients.
+    prerequisites: [crud-apis]
