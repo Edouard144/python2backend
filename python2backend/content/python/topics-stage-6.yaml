@@ -1,0 +1,82 @@
+stage: 6
+topics:
+  - id: what-is-django
+    title: What Django is
+    summary: A batteries-included framework for building web applications.
+    prerequisites: [pip-packages, classes-objects, http-https]
+  - id: django-installation
+    title: Django installation
+    summary: Install Django in a virtual environment.
+    prerequisites: [what-is-django, virtual-environments]
+  - id: projects-apps
+    title: Creating projects and applications
+    summary: How a Django project and its apps fit together.
+    prerequisites: [django-installation]
+  - id: django-architecture
+    title: Understanding Django architecture
+    summary: The request journey through Django.
+    prerequisites: [projects-apps]
+  - id: url-routing
+    title: URL routing
+    summary: Map URLs to the code that handles them.
+    prerequisites: [django-architecture]
+  - id: views
+    title: Views
+    summary: Functions and classes that handle requests.
+    prerequisites: [url-routing]
+  - id: templates
+    title: Templates
+    summary: Build HTML pages with dynamic data.
+    prerequisites: [views]
+  - id: models
+    title: Models
+    summary: Describe your data as Python classes.
+    prerequisites: [projects-apps, relational-databases]
+  - id: django-orm
+    title: Django ORM
+    summary: Query the database using Python.
+    prerequisites: [models, crud]
+  - id: migrations
+    title: Database migrations
+    summary: Keep the database in sync with your models.
+    prerequisites: [models]
+  - id: forms
+    title: Forms
+    summary: Collect and validate user input.
+    prerequisites: [views, templates]
+  - id: django-admin
+    title: Django admin
+    summary: A ready-made interface to manage your data.
+    prerequisites: [models, migrations]
+  - id: django-authentication
+    title: Authentication
+    summary: Register, log in and log out users.
+    prerequisites: [views, cookies-sessions, auth-concepts]
+  - id: permissions
+    title: Authorization and permissions
+    summary: Control what each user can do.
+    prerequisites: [django-authentication]
+  - id: middleware
+    title: Middleware
+    summary: Code that runs on every request and response.
+    prerequisites: [views, requests-responses]
+  - id: static-media-files
+    title: Static and media files
+    summary: Serve CSS, images and user uploads.
+    prerequisites: [templates]
+  - id: django-sessions
+    title: Sessions
+    summary: Remember data about a visitor between requests.
+    prerequisites: [cookies-sessions, django-authentication]
+  - id: django-security
+    title: Django security
+    summary: Use Django's built-in protections correctly.
+    prerequisites: [web-security, forms]
+  - id: django-testing
+    title: Testing Django applications
+    summary: Automated tests for views, models and forms.
+    prerequisites: [unit-testing, views]
+  - id: deployment-fundamentals
+    title: Deployment fundamentals
+    summary: Put your Django app on a real server.
+    prerequisites: [django-security, postgresql]
