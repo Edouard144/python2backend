@@ -79,7 +79,23 @@ projects:
     title: Authentication system
     description: Add registration, login, logout and protected pages.
     requires: [django-authentication, forms, templates]
+  - id: social-platform-api
+    title: Social platform API
+    description: Posts, follows and likes with documented, tested endpoints.
+    requires: [api-documentation, api-testing, file-uploads]
   - id: event-management
     title: Event management application
     description: Let users create and join events with relationships and permissions.
     requires: [models, django-orm, django-authentication, url-routing]
+  - id: student-management-api
+    title: Student management REST API
+    description: Build a full CRUD API for students, classes and grades.
+    requires: [serializers, viewsets, routers]
+  - id: ecommerce-backend
+    title: E-commerce backend
+    description: Products, carts and orders with authentication and permissions.
+    requires: [nested-serializers, jwt-authentication, drf-permissions]
+  - id: task-management-api
+    title: Task management API
+    description: An API for tasks with filtering, pagination and ownership rules.
+    requires: [filtering, pagination, custom-permissions]
