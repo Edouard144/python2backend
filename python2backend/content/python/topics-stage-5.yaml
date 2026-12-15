@@ -1,0 +1,58 @@
+stage: 5
+topics:
+  - id: how-internet-works
+    title: How the internet works
+    summary: How data travels between computers around the world.
+    prerequisites: [what-is-python]
+  - id: clients-servers
+    title: Clients and servers
+    summary: Who asks, who answers, and why it matters.
+    prerequisites: [how-internet-works]
+  - id: dns
+    title: DNS fundamentals
+    summary: How names like example.com become addresses.
+    prerequisites: [how-internet-works]
+  - id: http-https
+    title: HTTP and HTTPS
+    summary: The language browsers and servers speak.
+    prerequisites: [clients-servers]
+  - id: requests-responses
+    title: Requests and responses
+    summary: The anatomy of every web conversation.
+    prerequisites: [http-https]
+  - id: http-methods
+    title: HTTP methods
+    summary: GET, POST, PUT, PATCH and DELETE.
+    prerequisites: [requests-responses]
+  - id: status-codes
+    title: HTTP status codes
+    summary: How servers say what happened.
+    prerequisites: [requests-responses]
+  - id: headers-bodies
+    title: Headers and request bodies
+    summary: Metadata and data sent with every request.
+    prerequisites: [requests-responses, working-with-json]
+  - id: rest
+    title: REST architecture
+    summary: A standard way to design web APIs.
+    prerequisites: [http-methods, status-codes]
+  - id: apis
+    title: APIs
+    summary: How programs talk to other programs.
+    prerequisites: [rest, headers-bodies]
+  - id: auth-concepts
+    title: Authentication and authorization concepts
+    summary: Who you are versus what you may do.
+    prerequisites: [http-https]
+  - id: cookies-sessions
+    title: Cookies and sessions
+    summary: How websites remember users.
+    prerequisites: [headers-bodies, auth-concepts]
+  - id: cors
+    title: CORS
+    summary: Why browsers block some cross-site requests.
+    prerequisites: [headers-bodies]
+  - id: web-security
+    title: Basic web security
+    summary: Common attacks and how to prevent them.
+    prerequisites: [auth-concepts, cookies-sessions]
