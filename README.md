@@ -6,14 +6,22 @@ A free, open-source learning path for Python and Django backend development, del
 
 ## Status
 
-🚧 Early development. Stage 1 (Python Foundations) lessons are being written.
+🚀 First release. All 8 stages of the curriculum are written.
 
-## Install (from source for now)
+## Install
+
+```
+pip install python2backend
+python2backend start
+```
+
+To work on the project itself:
 
 ```
 git clone https://github.com/Edouard144/python2backend.git
 cd python2backend
-pip install -e .
+pip install -e ".[dev]"
+pytest
 ```
 
 ## Commands
