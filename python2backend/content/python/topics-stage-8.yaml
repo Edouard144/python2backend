@@ -1,0 +1,74 @@
+stage: 8
+topics:
+  - id: db-optimization
+    title: Advanced database optimization
+    summary: Make large databases fast and efficient.
+    prerequisites: [indexes, normalization, postgresql]
+  - id: query-optimization
+    title: Query optimization
+    summary: Find and fix slow queries.
+    prerequisites: [db-optimization, django-orm]
+  - id: transactions
+    title: Database transactions
+    summary: Group changes so they all succeed or all fail.
+    prerequisites: [constraints, django-orm]
+  - id: caching-redis
+    title: Caching and Redis
+    summary: Store expensive results for fast reuse.
+    prerequisites: [query-optimization]
+  - id: background-tasks
+    title: Background tasks
+    summary: Run slow work outside the request.
+    prerequisites: [crud-apis]
+  - id: celery
+    title: Celery
+    summary: A task queue for background and scheduled jobs.
+    prerequisites: [background-tasks, caching-redis]
+  - id: async-programming
+    title: Asynchronous programming
+    summary: Handle many waiting tasks with async and await.
+    prerequisites: [iterators-generators, background-tasks]
+  - id: channels-websockets
+    title: Django Channels and WebSockets
+    summary: Real-time two-way communication.
+    prerequisites: [async-programming, django-sessions]
+  - id: docker
+    title: Docker
+    summary: Package your app so it runs the same everywhere.
+    prerequisites: [linux-fundamentals, pip-packages]
+  - id: environment-configuration
+    title: Environment configuration
+    summary: Keep settings and secrets out of your code.
+    prerequisites: [django-security, docker]
+  - id: deployment
+    title: Deployment
+    summary: Run your backend on a real server.
+    prerequisites: [deployment-fundamentals, docker, environment-configuration]
+  - id: ci-cd
+    title: CI/CD
+    summary: Test and deploy automatically on every change.
+    prerequisites: [github, api-testing, deployment]
+  - id: logging
+    title: Logging
+    summary: Record what your application is doing.
+    prerequisites: [debugging, deployment]
+  - id: monitoring
+    title: Monitoring
+    summary: Know when your system is unhealthy.
+    prerequisites: [logging]
+  - id: security-practices
+    title: Security practices
+    summary: Harden your backend for production.
+    prerequisites: [django-security, jwt-authentication, environment-configuration]
+  - id: performance-optimization
+    title: Performance optimization
+    summary: Measure and improve response times.
+    prerequisites: [query-optimization, caching-redis, pagination]
+  - id: software-architecture
+    title: Software architecture
+    summary: Organize large systems into clear parts.
+    prerequisites: [django-architecture, abstraction, api-versioning]
+  - id: scalable-backend-design
+    title: Scalable backend design
+    summary: Design systems that grow with their users.
+    prerequisites: [software-architecture, performance-optimization, celery]
