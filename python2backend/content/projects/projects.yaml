@@ -99,3 +99,19 @@ projects:
     title: Task management API
     description: An API for tasks with filtering, pagination and ownership rules.
     requires: [filtering, pagination, custom-permissions]
+  - id: production-ready-api
+    title: Production-ready API
+    description: Take an API to production quality with tests, logging and security hardening.
+    requires: [api-testing, logging, security-practices]
+  - id: realtime-notifications
+    title: Real-time notification system
+    description: Push live notifications to users with WebSockets.
+    requires: [channels-websockets, jwt-authentication, caching-redis]
+  - id: background-processing-service
+    title: Background processing service
+    description: Process uploads and send emails with Celery workers.
+    requires: [celery, file-uploads, caching-redis]
+  - id: fully-deployed-backend
+    title: Fully deployed backend application
+    description: Containerize, deploy and automate a complete backend.
+    requires: [docker, deployment, ci-cd]
