@@ -13,9 +13,12 @@ license = { text = "MIT" }
 authors = [{ name = "Edouard TUYUBAHE", email = "edouardtuyubahe@gmail.com" }]
 keywords = ["python", "backend", "django", "learning", "cli", "education"]
 classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Education",
+    "Topic :: Education",
     "Programming Language :: Python :: 3",
     "License :: OSI Approved :: MIT License",
-    "Intended Audience :: Education",
 ]
 dependencies = [
     "typer>=0.12",
