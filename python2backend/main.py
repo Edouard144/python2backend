@@ -2,6 +2,7 @@ import typer
 
 from python2backend import __version__
 from python2backend.commands.check import check
+from python2backend.commands.exercise import exercise
 from python2backend.commands.learn import learn, topics
 from python2backend.commands.next import next_topic
 from python2backend.commands.progress import mark, progress
@@ -24,6 +25,7 @@ app.command("topics")(topics)
 app.command("progress")(progress)
 app.command("mark")(mark)
 app.command("check")(check)
+app.command("exercise")(exercise)
 app.command("search")(search)
 app.command("projects")(projects)
 app.command("next")(next_topic)

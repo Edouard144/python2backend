@@ -1,0 +1,6 @@
+exercises:
+  variables:
+    prompt: "A program runs `age = 17` and then `age = 18`. What value is stored in `age` at the end?"
+    answer: "18"
+    hint: "The second assignment replaces the value from the first assignment."
+    explanation: "A variable keeps the most recently assigned value, so `age` is 18."

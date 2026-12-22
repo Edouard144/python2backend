@@ -23,5 +23,8 @@ Programs need to remember things: a score, a name, a price.
 ## Challenge
 Create variables for your name, age and country. Print them in one sentence.
 
+Try the interactive check with `python2backend exercise variables`. It asks
+what value remains after a variable is assigned twice and explains the answer.
+
 ## Further reading
 https://docs.python.org/3/tutorial/introduction.html
