@@ -3,6 +3,45 @@ projects:
     title: Simple calculator
     description: Ask for two numbers and an operator, then print the result.
     requires: [input-output, operators, conditionals]
+    guide: |
+      # Build a simple calculator
+
+      **Goal:** Ask the user for two numbers and an operation, then display the result.
+      Save your work in a file named `calculator.py`. Use the lessons on input and output,
+      operators, and conditionals as references.
+
+      ## Steps
+
+      1. Create `calculator.py` and ask the user for a first number and a second number.
+         Convert each answer to a number with `float(input(...))` so decimal values work.
+      2. Ask which operation to use. Accept one of `+`, `-`, `*`, or `/`.
+      3. Use an `if`/`elif` chain to choose the matching calculation. For example:
+
+             if operation == "+":
+                 result = first + second
+
+         Add a branch for each of the other three operations.
+      4. Before dividing, check whether the second number is zero. If it is, print a
+         helpful message instead of dividing. For any other operation text, say which
+         four symbols are accepted.
+      5. Print the result with a short label, such as `Result: 8.0`.
+      6. Run `python calculator.py` several times. Try each operation, a decimal number,
+         division by zero, and an unknown operation.
+
+      ## Example run
+
+          First number: 12
+          Second number: 4
+          Operation (+, -, *, /): /
+          Result: 3.0
+
+      ## Review checklist
+
+      - [ ] The program asks for two numbers and an operation.
+      - [ ] It handles addition, subtraction, multiplication, and division.
+      - [ ] It explains division by zero without crashing.
+      - [ ] It explains when the operation is not supported.
+      - [ ] I tested all four operations and both error cases.
   - id: guessing-game
     title: Number guessing game
     description: The computer picks a number and the player guesses until correct.

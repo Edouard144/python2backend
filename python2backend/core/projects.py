@@ -12,6 +12,7 @@ class Project:
     title: str
     description: str
     requires: list = field(default_factory=list)
+    guide: str = ""
 
 
 def load_projects() -> list[Project]:
