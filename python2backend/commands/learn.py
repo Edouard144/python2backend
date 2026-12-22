@@ -18,7 +18,10 @@ def topics(
     """List all available topics."""
     items = load_topics(stage)
     if not items:
-        console.print(f"[yellow]No topics found for stage {stage}.[/yellow]")
+        console.print(
+            f"[yellow]No topics found for stage {stage}.[/yellow] "
+            "Run `python2backend roadmap` to see available stages."
+        )
         return
     table = Table(title="Topics" if stage is None else f"Stage {stage:02d}: Topics")
     table.add_column("Stage", justify="right", style="dim")

@@ -24,7 +24,10 @@ def check(
         return
 
     if get_topic(topic_id) is None:
-        console.print(f"[red]Unknown topic:[/red] {topic_id}")
+        console.print(
+            f"[red]Unknown topic:[/red] {topic_id}. Run `python2backend topics` "
+            "to see valid topic IDs."
+        )
         raise typer.Exit(code=1)
 
     missing = missing_prerequisites(topic_id)

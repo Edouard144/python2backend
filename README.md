@@ -12,10 +12,18 @@ A free, open-source learning path for Python and Django backend development, del
 
 ## Install
 
-```
+```powershell
 pip install python2backend
 python2backend start
 ```
+
+Start with `python2backend topics` to see the lesson IDs, then read the first
+lesson with `python2backend learn what-is-programming`. After practising, use
+`python2backend mark what-is-programming completed` to unlock later lessons.
+Valid progress statuses are `not_started`, `learning`, `practised`,
+`completed`, and `needs_revision`. Check your progress with
+`python2backend progress`; use `python2backend next` to find a lesson whose
+prerequisites are complete.
 
 To work on the project itself:
 
@@ -23,7 +31,7 @@ To work on the project itself:
 git clone https://github.com/Edouard144/python2backend.git
 cd python2backend
 pip install -e ".[dev]"
-pytest
+python -m pytest
 ```
 
 ## Commands

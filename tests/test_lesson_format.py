@@ -8,7 +8,6 @@ SECTIONS = ["## Concept", "## Why it matters", "## Code demonstration", "## Chal
 @pytest.mark.parametrize("topic", load_topics(), ids=lambda t: t.id)
 def test_written_lessons_follow_the_format(topic):
     lesson = read_lesson(topic.id)
-    if lesson is None:
-        pytest.skip("lesson not written yet")
+    assert lesson is not None, f"Missing lesson file for {topic.id}"
     for section in SECTIONS:
         assert section in lesson
